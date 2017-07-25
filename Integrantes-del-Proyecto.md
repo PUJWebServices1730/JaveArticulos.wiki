@@ -14,7 +14,20 @@
 
 ## Alejandra Chacón ([alejandrachacon](https://github.com/alejandrachacon))
   * Descripción
+Estudiante de Ingeniería de Sistemas 10mo semestre.
+Énfasis en Construcción de Software y Sistemas de Información.
+
   * Lenguajes de Programación 
+  - PHP
+  - SQL
+  - Java
+  - JavaEE
+  - JavaScript
+  - C++
+  - VisualBasic
+  - C
+  - C# 
+
 
 
 
