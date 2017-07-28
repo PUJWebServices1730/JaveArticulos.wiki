@@ -22,7 +22,15 @@
 ## Jhonan Espejo ([jhonan18](https://github.com/jhonan18))
 
   ### Descripción:
+>Estudiante de Ingeniería de Sistemas 10mo semestre.
+>Énfasis en Construcción de Software.
   ### Lenguajes de Programación: :1st_place_medal: 
+  - Java
+  - C++
+  - VisualBasic
+  - C
+  - C# 
+  - SQL
 ---
 ## Alejandra Chacón ([alejandrachacon](https://github.com/alejandrachacon))
 
