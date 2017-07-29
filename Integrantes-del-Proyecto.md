@@ -15,9 +15,9 @@
   - TypeScript
 ---
 ## Otoniel Salgado ([oto0308](https://github.com/oto0308))
-
+![](https://scontent.fbog2-2.fna.fbcdn.net/v/t1.0-1/p160x160/19989609_1686913274682524_5442949299164081505_n.jpg?oh=13855d5c12f6efea37f4f1af9d29932e&oe=59EDE186)
   ### Descripción:
->Estudiante de Ingeniería en Sistemas Computacionales actualmente me encuentro de intercambio escolar, soy de la Ciudad de México.
+>Estudiante de Ingeniería en Sistemas Computacionales actualmente me encuentro de intercambio escolar, soy de la Ciudad de México estudio en el Instituto Politécnico Nacional.
 
  ### Lenguajes de Programación:
   - C  
