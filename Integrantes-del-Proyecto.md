@@ -16,7 +16,13 @@
 ## Otoniel Salgado ([oto0308](https://github.com/oto0308))
 
   ### Descripción:
+>Estudiante de Ingeniería en Sistemas Computacionales actualmente me encuentro de intercambio escolar, soy de la Ciudad de México.
   ### Lenguajes de Programación:
+  -C
+  -Java
+  -Python
+  -C++
+  -PHP
 ---
 ## Jhonan Espejo ([jhonan18](https://github.com/jhonan18))
 
