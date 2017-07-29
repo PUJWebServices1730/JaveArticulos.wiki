@@ -13,6 +13,7 @@
   - C
   - Python
   - TypeScript
+---
 ## Otoniel Salgado ([oto0308](https://github.com/oto0308))
 
   ### Descripción:
