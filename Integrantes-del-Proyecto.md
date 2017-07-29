@@ -12,7 +12,6 @@
   - VisualBasic
   - C
   - Python
-  - HTML
   - TypeScript
 ## Otoniel Salgado ([oto0308](https://github.com/oto0308))
 
