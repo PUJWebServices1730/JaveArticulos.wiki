@@ -18,6 +18,7 @@
 
   ### Descripción:
 >Estudiante de Ingeniería en Sistemas Computacionales actualmente me encuentro de intercambio escolar, soy de la Ciudad de México.
+
   ### Lenguajes de Programación:
   -C
   -Java
