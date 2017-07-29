@@ -18,6 +18,23 @@
 
   ### Descripción:
 >Estudiante de Ingeniería en Sistemas Computacionales actualmente me encuentro de intercambio escolar, soy de la Ciudad de México.
+### Descripción:
+>Estudiante de Ingeniería de Sistemas 10mo semestre.
+>Énfasis en Construcción de Software y Sistemas de Información.
+
+ ### Lenguajes de Programación:
+  - PHP
+  - SQL
+  - Java
+  - JavaEE
+  - JavaScript
+  - C++
+  - VisualBasic
+  - C
+  - C# 
+  - Python
+
+---
 
   ### Lenguajes de Programación:
   -C
