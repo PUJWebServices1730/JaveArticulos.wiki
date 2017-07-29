@@ -1,8 +1,8 @@
 # Entregables
 
-## Diagrama de casos de uso
+## Diagrama de clases 
  https://ibb.co/m8mnh5
-## Diagrama de clases
+## Diagrama de casos de uso
  https://ibb.co/md5maQ
 
 ---
