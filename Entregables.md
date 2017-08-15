@@ -5,6 +5,9 @@
 ## Diagrama de casos de uso
  https://ibb.co/md5maQ
 
+## Diagrama de Componentes
+https://goo.gl/cc3Y5C
+
 ## Diagrama de Despliegue
 https://goo.gl/CMo4VN
 
