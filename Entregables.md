@@ -6,6 +6,6 @@
  https://ibb.co/md5maQ
 
 ## Diagrama de Despliegue
-![Despliegue](https://goo.gl/CMo4VN)
+https://goo.gl/CMo4VN
 
 ---
