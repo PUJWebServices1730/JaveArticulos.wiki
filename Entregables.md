@@ -43,6 +43,9 @@ Dentro de este paquete están las siguientes clases :
 
 Dentro de este paquete están las siguientes clases : 
   #### API Auth
+<br>
+Es creado como Web Service con un Web method llamado autenticarse que recibe un correo y una contraseña y autentica a partir del objeto de autenticación.
+
   #### API Usuario
   #### API Submision
 ```
