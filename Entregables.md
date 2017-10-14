@@ -1,15 +1,25 @@
 # Entregables
 
-## Diagrama de clases 
- https://ibb.co/m8mnh5
-## Diagrama de casos de uso
- https://ibb.co/md5maQ
+# Proyecto 1 - WSDL
+Para este proyecto se pretende llevar acabo los siguientes diagramas
 
-## Diagrama de Componentes
-https://goo.gl/cc3Y5C
+**Diagrama de Clases**
+<p align="center">
+  <img src="" width="700" alt = "diagrama"/>
+</p>
 
-## Diagrama de Despliegue
-https://goo.gl/CMo4VN
+
+**Diagrama de Componentes**
+<p align="center">
+  <img src="" width="700" alt = "diagrama"/>
+</p>
+
+
+**Diagrama de Despliegue**
+<p align="center">
+  <img src="" width="700" alt = "diagrama"/>
+</p>
+
 
 ## Server Soap
  https://github.com/jhonan18/Web-Server-Soap.git
