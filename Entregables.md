@@ -63,10 +63,10 @@ Atributos:
  * palabrasClave
  * usuarioIdusuario
  * submisionLista
-    - Evento.
-    - Revisión.
-    - Submisión.
-    - Usuario.
+### Evento.
+### Revisión.
+### Submisión.
+### Usuario.
 ```
 Main
 ```
