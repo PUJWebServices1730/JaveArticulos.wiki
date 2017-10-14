@@ -29,17 +29,20 @@ Para este proyecto se pretende llevar acabo los siguientes diagramas
 ## Server Soap
   Este proyecto cuenta con los siguientes paquetes :
 <br>
-    ** Componentes **
+    ### Componentes
+<br>
 Dentro de este paquete están las siguientes clases : 
   #### Componente Autenticación
   #### Componente Usuario
   #### Componente Submision
     ** API **
+<br>
 Dentro de este paquete están las siguientes clases : 
   #### API Auth
   #### API Usuario
   #### API Submision
-    ** Entities **
+    ** Entities ** 
+<br>
 Dentro de este paquete se encuentran la siguientes clases:
  ####Artículo.
 Queries:
