@@ -28,22 +28,26 @@ Para este proyecto se pretende llevar acabo los siguientes diagramas
 
 ## Server Soap
   Este proyecto cuenta con los siguientes paquetes :
-<br>
+
 ```
 Componentes
 ```
-<br>
+
 Dentro de este paquete están las siguientes clases : 
   #### Componente Autenticación
   #### Componente Usuario
   #### Componente Submision
-    ** API **
+```
+ API 
+```
 
 Dentro de este paquete están las siguientes clases : 
   #### API Auth
   #### API Usuario
   #### API Submision
-    ** Entities ** 
+```
+Entities
+``` 
 Dentro de este paquete se encuentran la siguientes clases:
  #### Artículo.
 Queries:
@@ -63,7 +67,9 @@ Atributos:
     - Revisión.
     - Submisión.
     - Usuario.
-    ### Main
+```
+Main
+```
    
 
  https://github.com/jhonan18/Web-Server-Soap.git
