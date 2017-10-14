@@ -11,7 +11,7 @@ Para este proyecto se pretende llevar acabo los siguientes diagramas
 
 **Diagrama de Componentes**
 <p align="center">
-  <img src="" width="700" alt = "diagrama"/>
+  <img src="https://github.com/PUJWebServices1730/JaveArticulos/blob/master/ModeloDeComponentes.png" width="700" alt = "diagrama"/>
 </p>
 
 
