@@ -43,11 +43,14 @@ Dentro de este paquete están las siguientes clases :
 
 Dentro de este paquete están las siguientes clases : 
   #### API Auth
-<br>
-Es creado como Web Service con un Web method llamado autenticarse que recibe un correo y una contraseña y autentica a partir del objeto de autenticación.
+Es creado como Web Service con un Web method llamado autenticarse que recibe un correo y una contraseña y autentica al usuario a partir del objeto tipo Componente autenticación.
 
   #### API Usuario
+Web service que expone tres métodos Crear Autor, crear Revisor, Usuario Tipo (devuelve la lista de usuarios que pertenecen a cierto tipo), cuya implementación está dada por los métodos de la clase Usuario Componente.
+
   #### API Submision
+Web Service que expone los servicios crear articulo, crear submision, agregar Revisor, calificar submision, calcular Calificación. Servicios provistos por el Submision Componente.
+
 ```
 Entities
 ``` 
@@ -67,9 +70,69 @@ Atributos:
  * usuarioIdusuario
  * submisionLista
 ### Evento.
+Queries:
+ * FindAll
+ * FindByIdEvento
+ * FindByTema
+ * FindByfechaInicio
+ * FindByfechaFin
+Atributos:
+ * idEvento
+ * tema
+ * fechaInicio
+ * fechaFin
+ * usuarioLista
+ * submisionLista
 ### Revisión.
+Queries:
+ * FindAll
+ * FindByIdrevision
+ * FindByCalificacion
+ * FindByComentarios
+Atributos:
+ * idRevision
+ * Calificación
+ * Comentarios
+ * submicionIdsumision (Submision type)
+ * usuarioIdusuario (Usuario type)
 ### Submisión.
+Queries:
+ * FindAll
+ * FindByIdsubmision
+ * FindByEstado
+ * FindByFechaSubida
+Atributos:
+ * idsumision
+ * estado
+ * fechaSubida
+ * revisionList
+ * articuloIdArticulo
+ * eventoIdevento
+ * usuarioIdUsuario
+
 ### Usuario.
+Queries:
+ * FindAll
+ * FindByIdUsuario
+ * FindByCorreo
+ * FindByContraseña
+ * FindByNombres
+ * FindByApellidos
+ * FindByFechaNacimiento
+ * FindByTipo
+ * Autenticación
+Atributos:
+ * idUsuario
+ * correo
+ * contraseña
+ * nombres
+ * apellidos
+ * fechaNacimiento
+ * tipo
+ * revisionList
+ * articuloList
+ * submisionList
+ * eventoIdEvento
 ```
 Main
 ```
