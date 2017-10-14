@@ -36,15 +36,14 @@ Dentro de este paquete están las siguientes clases :
   #### Componente Usuario
   #### Componente Submision
     ** API **
-<br>
+
 Dentro de este paquete están las siguientes clases : 
   #### API Auth
   #### API Usuario
   #### API Submision
     ** Entities ** 
-<br>
 Dentro de este paquete se encuentran la siguientes clases:
- ####Artículo.
+ #### Artículo.
 Queries:
  * FindAll
  * FindByTitulo
