@@ -29,7 +29,7 @@ Para este proyecto se pretende llevar acabo los siguientes diagramas
 ## Server Soap
   Este proyecto cuenta con los siguientes paquetes :
 <br>
-    *Componentes
+    > Componentes
 <br>
 Dentro de este paquete están las siguientes clases : 
   #### Componente Autenticación
