@@ -5,7 +5,7 @@ Para este proyecto se pretende llevar acabo los siguientes diagramas
 
 **Diagrama de Clases**
 <p align="center">
-  <img src="https://github.com/PUJWebServices1730/JaveArticulos/blob/master/Deployment%20Model.bmp" width="700" alt = "diagrama"/>
+  <img src="" width="700" alt = "diagrama"/>
 </p>
 
 
@@ -17,7 +17,7 @@ Para este proyecto se pretende llevar acabo los siguientes diagramas
 
 **Diagrama de Despliegue**
 <p align="center">
-  <img src="" width="700" alt = "diagrama"/>
+  <img src="https://github.com/PUJWebServices1730/JaveArticulos/blob/master/Deployment%20Model.bmp" width="700" alt = "diagrama"/>
 </p>
 
 
