@@ -27,7 +27,6 @@ Para este proyecto se pretende llevar acabo los siguientes diagramas
 
 
 ## Server Soap
-<p>
   Este proyecto cuenta con los siguientes paquetes :
     ### Componentes
 Dentro de este paquete están las siguientes clases : 
@@ -61,6 +60,6 @@ Atributos:
     - Usuario.
     ### Main
    
-</p>
+
  https://github.com/jhonan18/Web-Server-Soap.git
 ---
